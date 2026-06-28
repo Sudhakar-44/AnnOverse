@@ -1,0 +1,81 @@
+# =====================
+# Node
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+.next/
+out/
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# =====================
+# Environment
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# IDE
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Uploaded Images
+# =====================
+uploads/
+sessions/
+temp/
+
+# =====================
+# Model Weights
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+
+# =====================
+# Coverage
+# =====================
+coverage/
+
+# =====================
+# Cache
+# =====================
+.cache/

@@ -1,0 +1,6 @@
+{
+  "name": "VisionAnnotate AI",
+  "description": "PLASTICURE: An AI-assisted material annotation platform for recycling datasets, featuring Gemini Vision detection, YOLO/JSON/CSV exports, and strict material classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
